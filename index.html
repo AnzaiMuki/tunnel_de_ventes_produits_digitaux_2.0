@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>3 Jours Pour Vivre du Digital – Godwill Agbomenou</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Micro-données événement (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "3 Jours Pour Vivre du Digital",
+      "description": "Apprends à créer et vendre des produits digitaux depuis ton téléphone. Événement en ligne gratuit avec Godwill Agbomenou.",
+      "startDate": "2026-07-10T19:00:00+01:00",
+      "endDate": "2026-07-12T21:00:00+01:00",
+      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+      "location": {
+        "@type": "VirtualLocation",
+        "url": "https://www.go-godwillagbomenou.com/3dayslive"
+      },
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "organizer": {
+        "@type": "Person",
+        "name": "Godwill Agbomenou",
+        "url": "https://www.go-godwillagbomenou.com"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "XOF",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-01-01T00:00:00+01:00",
+        "url": "https://www.go-godwillagbomenou.com/3dayslive/#inscription"
+      }
+    }
+  </script>
+</head>
+<body class="landing">
+
+  <!-- Barre de progression de chargement -->
+  <div class="progress-bar loading-bar" id="loading-bar"></div>
+  <!-- Barre de progression de défilement -->
+  <div class="progress-bar scroll-progress" id="progress-bar"></div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Godwill Agbomenou" class="hero__img" id="hero-img" width="180" height="180" loading="eager">
+      <h1 class="hero__title" id="hero-title">3 Jours Gratuits pour Découvrir Comment Gagner de l'Argent en Ligne — Même Sans Diplôme</h1>
+      <p class="hero__subtitle" id="hero-subtitle">Apprends pas à pas à créer des produits digitaux et à les vendre grâce à ton téléphone. Aucune expérience requise.</p>
+      <a href="#inscription" class="btn btn--cta" id="hero-cta">Je m'inscris gratuitement</a>
+      <p class="hero__reassurance" id="hero-reassurance">🔒 Sans engagement. Places limitées.</p>
+    </div>
+  </header>
+
+  <!-- PROGRAMME -->
+  <section id="programme" class="programme">
+    <div class="container">
+      <h2 class="section-title anim-fade">Ce que tu vas vivre pendant ces 3 jours</h2>
+      <div class="programme__grid">
+        <div class="programme-card anim-fade">
+          <div class="programme-card__icon">💡</div>
+          <h3>Jour 1 : Le Déclic</h3>
+          <h4>Objectif :</h4>
+          <p>Comprendre qu’un business digital est possible sans capital, réseau ou expérience.</p>
+          <h4>Compétences acquises :</h4>
+          <ul>
+            <li>Identifier les 3 types de produits digitaux rentables en Afrique</li>
+            <li>Choisir ton modèle selon ta personnalité</li>
+            <li>Installer les bons outils gratuits sur ton téléphone</li>
+          </ul>
+          <p><strong>Exemple concret :</strong> Une participante a découvert le modèle des « ebooks de recettes africaines » et a vendu 12 exemplaires en 5 jours via WhatsApp.</p>
+          <p><strong>Résultat :</strong> Tu sauras quel business lancer, même sans capital.</p>
+        </div>
+        <div class="programme-card anim-fade">
+          <div class="programme-card__icon">🎨</div>
+          <h3>Jour 2 : La Création</h3>
+          <h4>Objectif :</h4>
+          <p>Créer ton premier produit digital (ebook, audio, template) sans compétences techniques.</p>
+          <h4>Compétences acquises :</h4>
+          <ul>
+            <li>Enregistrer une formation audio de qualité avec ton téléphone</li>
+            <li>Concevoir une couverture attrayante avec Canva mobile</li>
+            <li>Fixer un prix rentable et empaqueter ton produit</li>
+          </ul>
+          <p><strong>Exemple :</strong> Un étudiant a créé un pack de statuts WhatsApp motivants et a généré 45 000 FCFA en une semaine.</p>
+          <p><strong>Résultat :</strong> Tu repars avec un produit prêt à vendre.</p>
+        </div>
+        <div class="programme-card anim-fade">
+          <div class="programme-card__icon">💰</div>
+          <h3>Jour 3 : La Vente</h3>
+          <h4>Objectif :</h4>
+          <p>Mettre en ligne et vendre ton produit via Mobile Money, sans site web.</p>
+          <h4>Compétences acquises :</h4>
+          <ul>
+            <li>Créer un lien de paiement simple (Flutterwave, Paydunya)</li>
+            <li>Rédiger des statuts WhatsApp qui vendent automatiquement</li>
+            <li>Obtenir tes premiers clients via Facebook et groupes ciblés</li>
+          </ul>
+          <p><strong>Exemple :</strong> Une maman a utilisé un statut WhatsApp pour vendre 22 exemplaires de son guide de jardinage.</p>
+          <p><strong>Résultat :</strong> Ta première vente possible dans les 48h.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORYTELLING -->
+  <section id="story" class="story">
+    <div class="container">
+      <h2 class="section-title anim-fade">De cybercafé à conférencier international</h2>
+      <div class="story__container">
+        <div class="story__before anim-fade">
+          <img src="https://images.unsplash.com/photo-1533636721434-0e2a61030955?w=400&h=250&fit=crop" alt="Godwill à ses débuts">
+          <h3>Avant</h3>
+          <p>« Il y a 5 ans, je travaillais dans un cybercafé à Cotonou. Sans ordinateur, sans capital, sans réseau. On me disait que gagner de l'argent en ligne était pour les Américains. »</p>
+        </div>
+        <div class="story__after anim-fade">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=400&h=250&fit=crop" alt="Godwill aujourd'hui">
+          <h3>Aujourd'hui</h3>
+          <p>« J'ai accompagné plus de 1000 personnes, généré 200 millions FCFA pour mes élèves, et reçu un trophée de Systeme.io. Ma mission : prouver que tout Africain peut vivre du digital avec son téléphone. »</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREUVE SOCIALE -->
+  <section id="preuve" class="preuve">
+    <div class="container">
+      <h2 class="section-title anim-fade">Ils l'ont fait, pourquoi pas toi ?</h2>
+      <div class="preuve__chiffres anim-fade">
+        <div class="chiffre-item"><div class="chiffre">1000+</div><div class="label">personnes accompagnées</div></div>
+        <div class="chiffre-item"><div class="chiffre">200M</div><div class="label">FCFA générés par les étudiants</div></div>
+      </div>
+      <div class="badge-systeme anim-fade">
+        <img src="https://cdn-icons-png.flaticon.com/512/2583/2583430.png" alt="Trophée">
+        <div class="badge-text"><p><strong>Récompense Systeme.io</strong> – Trophée remis pour avoir dépassé 50 000 € de chiffre d'affaires.</p></div>
+      </div>
+      <div class="temoignages">
+        <div class="temoignage-card anim-fade">
+          <p>« Je n’y croyais pas du tout. Avec le téléphone, j’ai créé une formation audio sur le tressage et j’ai gagné 180 000 FCFA en 2 semaines. Merci Godwill ! »</p>
+          <div class="auteur"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=50&h=50&fit=crop&crop=face" alt="Aminata"> Aminata K. <span>(Bénin)</span></div>
+        </div>
+        <div class="temoignage-card anim-fade">
+          <p>« J’ai suivi les 3 jours et le lendemain j’ai appliqué. 4 jours plus tard, j’avais 3 clients pour mon ebook. »</p>
+          <div class="auteur"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop&crop=face" alt="Koffi"> Koffi M. <span>(Côte d'Ivoire)</span></div>
+        </div>
+        <div class="temoignage-card anim-fade">
+          <p>« Je cherchais une activité sans investissement. Grâce à la formation, je vends des modèles de CV et ça paie mes factures Internet. »</p>
+          <div class="auteur"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=50&h=50&fit=crop&crop=face" alt="Fatima"> Fatima S. <span>(Sénégal)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPTURES D'ÉCRAN -->
+  <section id="captures" class="captures">
+    <div class="container">
+      <h2 class="section-title anim-fade">La preuve par l’image</h2>
+      <p class="section-subtitle anim-fade">Captures réelles de nos étudiants</p>
+      <div class="captures__grid">
+        <div class="capture-card anim-fade">
+          <img src="assets/1.png" alt="Capture WhatsApp 1" loading="lazy">
+          <p class="capture-legende">Vente d’un ebook de recettes – 12 500 FCFA reçus</p>
+        </div>
+        <div class="capture-card anim-fade">
+          <img src="assets/2.png" alt="Capture WhatsApp 2" loading="lazy">
+          <p class="capture-legende">Formation audio vendue à 15 personnes en 3 jours</p>
+        </div>
+        <div class="capture-card anim-fade">
+          <img src="assets/3.png" alt="Capture Mobile Money" loading="lazy">
+          <p class="capture-legende">Solde Moov après une semaine – +75 000 FCFA</p>
+        </div>
+        <div class="capture-card anim-fade">
+          <img src="assets/4.png" alt="Capture témoignage" loading="lazy">
+          <p class="capture-legende">Message de remerciement d’une cliente satisfaite</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPTE À REBOURS -->
+  <section class="countdown-section anim-fade">
+    <div class="container">
+      <p>⏳ L'événement commence dans</p>
+      <div id="countdown-timer" class="countdown-timer">
+        <span id="days">00</span>j <span id="hours">00</span>h <span id="minutes">00</span>m <span id="seconds">00</span>s
+      </div>
+      <p class="countdown-note">Ne manque pas le direct, réserve ta place maintenant.</p>
+    </div>
+  </section>
+
+  <!-- FORMULAIRE -->
+  <section id="inscription" class="inscription">
+    <div class="container">
+      <h2 class="section-title anim-fade">Prêt à créer ton revenu digital ?</h2>
+      <form id="signup" class="form-signup anim-fade" action="https://formspree.io/f/xeenrbnq" method="POST">
+        <input type="text" name="prenom" id="prenom" placeholder="Ton prénom" required>
+        <input type="email" name="email" id="email" placeholder="Ton adresse email" required>
+        <input type="tel" name="whatsapp" id="whatsapp" placeholder="WhatsApp (optionnel, indicatif inclus)">
+        <button type="submit" class="btn btn--submit">OUI, je veux ma place gratuite !</button>
+        <p class="form__reassurance">🔒 Aucune carte bancaire. Accès immédiat. Désinscription facile.</p>
+      </form>
+      <p class="microcopy">🔥 Plus que <span id="places-count">47</span> places disponibles.</p>
+      <div class="share-block anim-fade">
+        <p>Tu penses à un ami ?</p>
+        <button id="share-btn" class="btn btn--share">📤 Partager cet événement</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <p>© 2025 Godwill Agbomenou – Contact : <a href="mailto:agbomenougodwill21@gmail.com">agbomenougodwill21@gmail.com</a></p>
+  </footer>
+
+  <!-- STICKY CTA -->
+  <div class="sticky-cta" id="sticky-cta">
+    <a href="#inscription" class="btn">Je m’inscris gratuitement</a>
+  </div>
+
+  <!-- NOTIFICATION SOCIALE FLOTTANTE -->
+  <div id="social-popup" class="social-popup">
+    <img id="social-popup-img" src="" alt="" width="30" height="30">
+    <span id="social-popup-text"></span>
+  </div>
+
+  <!-- WIDGET WHATSAPP CONVERSATIONNEL -->
+  <div class="whatsapp-widget" id="whatsapp-widget">
+    <div class="whatsapp-bubble" id="whatsapp-bubble" style="display:none;">
+      <p>Une question ?<br>Discutons sur WhatsApp</p>
+      <button class="whatsapp-close" id="whatsapp-close" aria-label="Fermer">✕</button>
+    </div>
+    <a href="https://wa.me/2290141595929?text=Salut%20Godwill%2C%20j%27ai%20une%20question%20sur%20l%27%C3%A9v%C3%A9nement%20de%203%20jours.%20Mon%20pr%C3%A9nom%20est%20" target="_blank" rel="noopener" class="whatsapp-btn" id="whatsapp-btn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="40" height="40">
+    </a>
+  </div>
+
+  <!-- CHATBOT FLOTTANT -->
+  <div class="chatbot-floating" id="chatbot-floating">
+    <div class="chatbot-toggle" id="chatbot-toggle">
+      <i class="fas fa-comment-dots"></i>
+    </div>
+    <div class="chatbot-window" id="chatbot-window">
+      <div class="chatbot-header">
+        <i class="fas fa-robot"></i> Assistant Godwill
+        <button id="chatbot-clear" aria-label="Effacer la conversation" title="Effacer la conversation">🗑️</button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="msg bot-msg">
+          Salut ! Je suis l'assistant virtuel de Godwill. Pose-moi une question ou choisis un sujet ci-dessous.
+        </div>
+      </div>
+      <div class="chatbot-suggestions" id="chatbot-suggestions">
+        <button class="sugg-btn" data-q="Est-ce que ça marche si je suis au Bénin / Cameroun / Sénégal ?">🌍 Mon pays ?</button>
+        <button class="sugg-btn" data-q="Je suis totalement débutant, puis-je suivre ?">🎓 Débutant</button>
+        <button class="sugg-btn" data-q="Combien de temps par jour ?">⏱️ Temps</button>
+        <button class="sugg-btn" data-q="Quels moyens de paiement puis-je recevoir ?">💳 Paiement</button>
+        <button class="sugg-btn" data-q="L'événement est-il vraiment gratuit ?">🆓 Gratuité</button>
+        <button class="sugg-btn" data-q="Et si je n’ai pas de smartphone ?">📱 Smartphone</button>
+      </div>
+      <div class="chatbot-input-row">
+        <input type="text" id="chatbot-input" placeholder="Écrivez votre question...">
+        <button id="chatbot-send">Envoyer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="js/hero.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/sticky.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

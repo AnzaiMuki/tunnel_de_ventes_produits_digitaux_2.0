@@ -1,0 +1,95 @@
+/* ==============================
+   ANIMATIONS & KEYFRAMES
+   ============================== */
+
+/* Sticky CTA animation */
+.sticky-cta .btn {
+  animation: pulse-cta 2s ease-in-out 3s infinite;
+  position: relative;
+}
+.sticky-cta .btn::after {
+  content: "👇";
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bounce-arrow 1s ease infinite;
+  font-size: 0.9rem;
+}
+
+/* WhatsApp bubble */
+.whatsapp-bubble {
+  animation: fadeInUp 0.3s ease, bounceIn 0.6s ease;
+}
+
+/* Chatbot toggle oscillant */
+#chatbot-toggle {
+  animation: swing 3s ease-in-out infinite;
+}
+
+/* Flash compteur de places */
+#places-count.flash {
+  animation: flashScale 0.3s ease;
+}
+
+/* Messages du chatbot */
+.msg {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Classes d'animation génériques */
+.anim-fade {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  filter: blur(2px);
+  transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1), filter 0.6s ease-out;
+}
+.anim-fade.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* Keyframes */
+@keyframes pulse-cta {
+  0%   { transform: scale(1); box-shadow: 0 0 10px var(--gold); }
+  50%  { transform: scale(1.04); box-shadow: 0 0 25px var(--gold); }
+  100% { transform: scale(1); box-shadow: 0 0 10px var(--gold); }
+}
+@keyframes bounce-arrow {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(-5px); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bounceIn {
+  0%   { opacity: 0; transform: scale(0.3); }
+  50%  { opacity: 1; transform: scale(1.05); }
+  70%  { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+@keyframes swing {
+  0%,100% { transform: rotate(0); }
+  50%     { transform: rotate(5deg); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes flashScale {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); color: var(--gold); }
+  100% { transform: scale(1); color: #f5f5f5; }
+}
+
+/* Réduction de mouvement */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

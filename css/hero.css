@@ -1,0 +1,71 @@
+/* ==============================
+   HERO
+   ============================== */
+.hero {
+  background: linear-gradient(135deg, #0a0a0a 0%, #0f1a2b 100%);
+  padding: 40px 0 50px;
+  text-align: center;
+}
+.hero__img {
+  width: 180px; height: 180px; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--gold); margin: 0 auto 25px; background: #222;
+  opacity: 0;
+  transform: scale(1.4) rotate(-3deg);
+  transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.7s ease;
+}
+.hero__img.visible {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+.hero__title {
+  font-size: 2rem; margin-bottom: 15px; color: var(--gold); letter-spacing: -0.5px;
+}
+.hero__title .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(4px);
+  transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1), filter 0.5s ease;
+}
+.hero__title .word.revealed {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+.hero__title .word.word-break {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+.hero__subtitle {
+  font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 25px;
+  opacity: 0;
+  transform: translateX(-20px);
+  filter: blur(4px);
+  transition: opacity 0.5s ease, transform 0.5s ease, filter 0.5s ease;
+}
+.hero__subtitle.visible {
+  opacity: 1;
+  transform: translateX(0);
+  filter: blur(0);
+}
+.hero__cta {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+}
+.hero__cta.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+.hero__reassurance {
+  font-size: 0.9rem; color: #888; margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.hero__reassurance.visible { opacity: 1; }
+
+@media (max-width: 480px) {
+  .hero__title { font-size: 1.7rem; }
+}
